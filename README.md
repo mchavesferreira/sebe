@@ -1,6 +1,12 @@
 # sebe
 Sistemas Embarcados
 
+
+Linux no celular
+
+https://github.com/malvino11-28/linudex/blob/main/README.pt.md
+
+
 # Atividades Avaliativas
 
 # Proetos da turma 2026-1 
